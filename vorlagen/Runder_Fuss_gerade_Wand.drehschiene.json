@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "name": "Runder Fuß + gerade Wand",
+ "kat": "Profilschiene",
+ "mode": "profil",
+ "T": 5,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 0,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "arc",
+    "h": 40,
+    "dx": 25,
+    "R": 40,
+    "dir": 1
+   },
+   {
+    "type": "line",
+    "h": 60,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 60,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": []
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "fase1",
+  "where": "kante",
+  "b": 3,
+  "e": 1
+ },
+ "holes": [
+  {
+   "rel": true,
+   "u": 0.6,
+   "v": 70,
+   "d": 10
+  }
+ ],
+ "note": "100×60×5 mm; unten Radius 40/Tiefe 25/Höhe 40, oben gerade 60"
+}

@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "name": "Knochen mit Kerben",
+ "kat": "Formschiene",
+ "mode": "frei",
+ "T": 4,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "line",
+    "h": 100,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 45,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": [
+   {
+    "x": 0,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 12,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 14,
+    "y": 5,
+    "c": false
+   },
+   {
+    "x": 19,
+    "y": 7,
+    "c": false
+   },
+   {
+    "x": 24,
+    "y": 5,
+    "c": false
+   },
+   {
+    "x": 26,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 44,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 40,
+    "y": 50,
+    "c": false
+   },
+   {
+    "x": 44,
+    "y": 100,
+    "c": true
+   },
+   {
+    "x": 26,
+    "y": 100,
+    "c": true
+   },
+   {
+    "x": 24,
+    "y": 95,
+    "c": false
+   },
+   {
+    "x": 19,
+    "y": 93,
+    "c": false
+   },
+   {
+    "x": 14,
+    "y": 95,
+    "c": false
+   },
+   {
+    "x": 12,
+    "y": 100,
+    "c": true
+   },
+   {
+    "x": 0,
+    "y": 100,
+    "c": true
+   },
+   {
+    "x": 6,
+    "y": 50,
+    "c": false
+   }
+  ]
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "rund2",
+  "where": "alle",
+  "b": 2.5,
+  "e": 1.2
+ },
+ "holes": [
+  {
+   "x": 22,
+   "y": 50,
+   "d": 10
+  }
+ ],
+ "note": "Knochenform ca. 100×44 mm mit Kerben"
+}

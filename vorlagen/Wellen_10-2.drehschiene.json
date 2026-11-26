@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "name": "Wellen 10/2",
+ "kat": "Profilschiene",
+ "mode": "profil",
+ "T": 5,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "wave",
+    "n": 10,
+    "p": 10,
+    "a": 2,
+    "form": "bogen",
+    "inv": false,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 47,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": []
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "fase1",
+  "where": "kante",
+  "b": 3,
+  "e": 1
+ },
+ "holes": [
+  {
+   "rel": true,
+   "u": 0.65,
+   "v": 18,
+   "d": 10
+  }
+ ],
+ "note": "105×47×5 mm, Wellenhöhe 10, Tiefe 2"
+}

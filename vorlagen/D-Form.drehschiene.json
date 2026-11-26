@@ -1,0 +1,94 @@
+{
+ "version": 1,
+ "name": "D-Form",
+ "kat": "Formschiene",
+ "mode": "frei",
+ "T": 4,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "line",
+    "h": 100,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 45,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": [
+   {
+    "x": 0,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 30,
+    "y": 2,
+    "c": false
+   },
+   {
+    "x": 50,
+    "y": 20,
+    "c": false
+   },
+   {
+    "x": 55,
+    "y": 50,
+    "c": false
+   },
+   {
+    "x": 50,
+    "y": 80,
+    "c": false
+   },
+   {
+    "x": 30,
+    "y": 98,
+    "c": false
+   },
+   {
+    "x": 0,
+    "y": 100,
+    "c": true
+   }
+  ]
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "rund2",
+  "where": "alle",
+  "b": 3,
+  "e": 1.2
+ },
+ "holes": [
+  {
+   "x": 20,
+   "y": 50,
+   "d": 10
+  }
+ ],
+ "note": "D-Form ca. 100×55 mm"
+}

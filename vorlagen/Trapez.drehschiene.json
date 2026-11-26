@@ -1,0 +1,89 @@
+{
+ "version": 1,
+ "name": "Trapez",
+ "kat": "Formschiene",
+ "mode": "frei",
+ "T": 4,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "line",
+    "h": 100,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 45,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": [
+   {
+    "x": 0,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 52,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 44,
+    "y": 88,
+    "c": false
+   },
+   {
+    "x": 34,
+    "y": 106,
+    "c": false
+   },
+   {
+    "x": 22,
+    "y": 104,
+    "c": false
+   },
+   {
+    "x": 12,
+    "y": 80,
+    "c": true
+   }
+  ]
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "rund2",
+  "where": "alle",
+  "b": 3,
+  "e": 1.2
+ },
+ "holes": [
+  {
+   "x": 28,
+   "y": 70,
+   "d": 10
+  }
+ ],
+ "note": "Trapez ca. 106×52 mm"
+}

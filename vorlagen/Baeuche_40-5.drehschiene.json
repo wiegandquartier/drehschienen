@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "name": "Bäuche 40/5",
+ "kat": "Profilschiene",
+ "mode": "profil",
+ "T": 5,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "wave",
+    "n": 3,
+    "p": 40,
+    "a": 5,
+    "form": "bogen",
+    "inv": false,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 55,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": []
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "fase1",
+  "where": "kante",
+  "b": 3,
+  "e": 1
+ },
+ "holes": [
+  {
+   "rel": true,
+   "u": 0.65,
+   "v": 20,
+   "d": 10
+  }
+ ],
+ "note": "125×55×5 mm, Wellenhöhe 40, Tiefe 5"
+}

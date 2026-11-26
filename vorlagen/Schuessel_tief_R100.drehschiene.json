@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "name": "Schüssel tief (R100)",
+ "kat": "Profilschiene",
+ "mode": "profil",
+ "T": 5,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 0,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "arc",
+    "h": 100,
+    "dx": 30,
+    "R": 100,
+    "dir": 1
+   }
+  ]
+ },
+ "body": {
+  "W": 57,
+  "back": "parallel",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": []
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "fase1",
+  "where": "kante",
+  "b": 3,
+  "e": 1
+ },
+ "holes": [
+  {
+   "rel": true,
+   "u": 0.5,
+   "v": 22,
+   "d": 10
+  }
+ ],
+ "note": "100×57×5 mm, Radius 100, Tiefe 30"
+}

@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "name": "Großer Halbmond mit Kerbe",
+ "kat": "Formschiene",
+ "mode": "frei",
+ "T": 5,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "line",
+    "h": 100,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 45,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": [
+   {
+    "x": 0,
+    "y": 0,
+    "c": true
+   },
+   {
+    "x": 40,
+    "y": 12,
+    "c": false
+   },
+   {
+    "x": 65,
+    "y": 75,
+    "c": false
+   },
+   {
+    "x": 40,
+    "y": 138,
+    "c": false
+   },
+   {
+    "x": 0,
+    "y": 150,
+    "c": true
+   },
+   {
+    "x": 0,
+    "y": 88,
+    "c": true
+   },
+   {
+    "x": 14,
+    "y": 75,
+    "c": true
+   },
+   {
+    "x": 0,
+    "y": 62,
+    "c": true
+   }
+  ]
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "rund2",
+  "where": "alle",
+  "b": 4,
+  "e": 1.5
+ },
+ "holes": [
+  {
+   "x": 30,
+   "y": 45,
+   "d": 14
+  }
+ ],
+ "note": "ca. 150×65 mm"
+}

@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "name": "Niere (TPU, flexibel)",
+ "kat": "Weiche Schiene",
+ "mode": "frei",
+ "T": 6,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "line",
+    "h": 100,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 45,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": [
+   {
+    "x": 10,
+    "y": 0,
+    "c": false
+   },
+   {
+    "x": 45,
+    "y": 2,
+    "c": false
+   },
+   {
+    "x": 80,
+    "y": 3,
+    "c": false
+   },
+   {
+    "x": 90,
+    "y": 20,
+    "c": false
+   },
+   {
+    "x": 85,
+    "y": 42,
+    "c": false
+   },
+   {
+    "x": 60,
+    "y": 50,
+    "c": false
+   },
+   {
+    "x": 45,
+    "y": 45,
+    "c": false
+   },
+   {
+    "x": 30,
+    "y": 48,
+    "c": false
+   },
+   {
+    "x": 8,
+    "y": 46,
+    "c": false
+   },
+   {
+    "x": 0,
+    "y": 25,
+    "c": false
+   }
+  ]
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "rund2",
+  "where": "alle",
+  "b": 3,
+  "e": 1.5
+ },
+ "holes": [],
+ "note": "Niere ca. 90×50 mm – in TPU 95A drucken für flexible Schiene"
+}

@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "name": "Große Schüssel",
+ "kat": "Profilschiene",
+ "mode": "profil",
+ "T": 5,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 25,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "arc",
+    "h": 110,
+    "dx": 55,
+    "R": 120,
+    "dir": 1
+   }
+  ]
+ },
+ "body": {
+  "W": 99,
+  "back": "gerade",
+  "rTop": 15,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": []
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "fase1",
+  "where": "kante",
+  "b": 3,
+  "e": 1
+ },
+ "holes": [
+  {
+   "rel": true,
+   "u": 0.7,
+   "v": 25,
+   "d": 12
+  }
+ ],
+ "note": "135×99×5 mm, gebogene Form für große Schüsseln"
+}

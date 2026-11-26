@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "name": "Bohne",
+ "kat": "Formschiene",
+ "mode": "frei",
+ "T": 4,
+ "mirror": false,
+ "profil": {
+  "x0": 0,
+  "topExtra": 5,
+  "foot": {
+   "h": 0,
+   "dx": 2,
+   "form": "stufe"
+  },
+  "segs": [
+   {
+    "type": "line",
+    "h": 100,
+    "dx": 0
+   }
+  ]
+ },
+ "body": {
+  "W": 45,
+  "back": "gerade",
+  "rTop": 6,
+  "rBot": 3,
+  "rKopf": 2,
+  "grip": {
+   "on": false,
+   "y": 50,
+   "len": 30,
+   "depth": 4
+  }
+ },
+ "frei": {
+  "pts": [
+   {
+    "x": 20,
+    "y": 0,
+    "c": false
+   },
+   {
+    "x": 38,
+    "y": 10,
+    "c": false
+   },
+   {
+    "x": 44,
+    "y": 45,
+    "c": false
+   },
+   {
+    "x": 38,
+    "y": 85,
+    "c": false
+   },
+   {
+    "x": 20,
+    "y": 96,
+    "c": false
+   },
+   {
+    "x": 5,
+    "y": 85,
+    "c": false
+   },
+   {
+    "x": 0,
+    "y": 50,
+    "c": false
+   },
+   {
+    "x": 5,
+    "y": 12,
+    "c": false
+   }
+  ]
+ },
+ "imp": {
+  "outline": [],
+  "holes": []
+ },
+ "edge": {
+  "type": "rund2",
+  "where": "alle",
+  "b": 3,
+  "e": 1.2
+ },
+ "holes": [
+  {
+   "x": 22,
+   "y": 55,
+   "d": 10
+  }
+ ],
+ "note": "Oval ca. 96×44 mm"
+}

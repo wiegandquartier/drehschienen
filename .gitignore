@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+# Editoren
+.vscode/
+.idea/
+*.swp
+# OpenSCAD-Ausgaben beim Testen
+openscad/*.stl
+# Ablage der Claude-App
+Claude outputs/
